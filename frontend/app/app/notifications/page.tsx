@@ -1,0 +1,1 @@
+export default function Notifications(){return <div className="content"><h1 className="page-title">Notifications</h1><p className="page-subtitle">Updates about the knowledge you follow.</p><div className="empty">You are all caught up.</div></div>}

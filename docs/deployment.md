@@ -1,0 +1,3 @@
+# Deployment
+
+Deploy `frontend` to Vercel and `backend` to a Python ASGI host such as Render or Railway. Configure the same Clerk production key pair in both server environments: Next.js uses the secret key for middleware and server-side route protection, while FastAPI uses it to verify API sessions. Set `CLERK_AUTHORIZED_PARTIES` and `FRONTEND_URL` to the exact HTTPS frontend origin, and point `MONGODB_URL` to Atlas. Keep `CLERK_SECRET_KEY` and database credentials in server-side secrets; only the publishable Clerk key belongs in `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`. Create the Atlas Search index before enabling it. Configure CORS for the exact frontend origin. The Compose MongoDB service is for development only. See [clerk-auth.md](clerk-auth.md).

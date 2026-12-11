@@ -1,0 +1,1 @@
+"use client";export default function Favorites(){return <div className="content"><h1 className="page-title">Favorites</h1><p className="page-subtitle">Keep important knowledge close at hand.</p><div className="empty">Favorite notes will appear here.</div></div>}
